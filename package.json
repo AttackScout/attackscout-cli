@@ -1,6 +1,6 @@
 {
   "name": "attackscout",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "AttackScout en ligne de commande : audit public d'un domaine (note A-F, SSL, DNS, e-mail, échéances). AttackScout command line: public domain audit.",
   "license": "MIT",
   "type": "module",

@@ -9,8 +9,15 @@ Every release has its own section: the CI refuses a version tag without one
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-04
+
 ### Added
 
-- Initial code of the AttackScout command-line client (`bin/`, `src/`, tests). Not yet published to npm; the README explains how to run it from GitHub.
+- First stable release of the AttackScout command-line client: `attackscout check <domain>` runs the public audit of a domain and prints its grade (A to F), the SSL certificate, DNS and email (SPF, DKIM, DMARC) findings and the upcoming deadlines.
+- Options `--json` (raw API result), `--fail-on none|ssl|email|any`, `--min-grade A..F` for CI pipelines, `--lang` (fr or en text), `--api-url`, `--timeout` and `--no-color`.
+- Exit codes: 0 ok, 1 problem found, 2 usage, 3 API or network error, 4 quota reached.
+- The API key is read only from the `ATTACKSCOUT_API_KEY` environment variable. No telemetry, nothing written to disk; the only data sent is the domain name, with the key, to attackscout.com.
+- Node.js 20 or later, no runtime dependency. Runs from GitHub with `npx github:AttackScout/attackscout-cli check example.com`.
 
-[Unreleased]: https://github.com/AttackScout/attackscout-cli/commits/main
+[Unreleased]: https://github.com/AttackScout/attackscout-cli/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/AttackScout/attackscout-cli/releases/tag/v1.0.0
