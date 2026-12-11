@@ -1,14 +1,36 @@
 {
   "name": "attackscout",
-  "version": "1.0.0",
-  "description": "AttackScout en ligne de commande : audit public d'un domaine (note A-F, SSL, DNS, e-mail, échéances). AttackScout command line: public domain audit.",
+  "version": "1.0.1",
+  "description": "Audit the public security of a domain from your terminal or CI: grade A to F, SSL certificate, DNS, email (SPF, DKIM, DMARC) and deadlines.",
   "license": "MIT",
   "type": "module",
-  "bin": { "attackscout": "bin/attackscout.js" },
-  "files": ["bin", "src", "README.md", "LICENSE"],
-  "engines": { "node": ">=20" },
-  "keywords": ["attackscout", "security", "ssl", "dns", "spf", "dmarc", "dkim", "audit", "cli"],
-  "homepage": "https://attackscout.com",
+  "bin": {
+    "attackscout": "bin/attackscout.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "security",
+    "security-audit",
+    "dmarc",
+    "spf",
+    "dkim",
+    "ssl",
+    "tls",
+    "dns",
+    "email-security",
+    "domain",
+    "cli",
+    "ci"
+  ],
+  "homepage": "https://attackscout.com/en?utm_source=npm&utm_medium=package&utm_campaign=attackscout-cli",
   "scripts": {
     "test": "vitest run",
     "coverage": "vitest run --coverage"
@@ -16,5 +38,12 @@
   "devDependencies": {
     "@vitest/coverage-v8": "4.1.12",
     "vitest": "4.1.12"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AttackScout/attackscout-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AttackScout/attackscout-cli/issues"
   }
 }
