@@ -9,6 +9,17 @@ Every release has its own section: the CI refuses a version tag without one
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-11
+
+### Changed
+
+- Published on npm: run it with `npx attackscout check example.com`.
+- Package metadata: English description, repository, issue tracker and keywords.
+
+### Fixed
+
+- The link to create a free API key now opens the account page.
+
 ## [1.0.0] - 2026-12-04
 
 ### Added
@@ -20,4 +31,5 @@ Every release has its own section: the CI refuses a version tag without one
 - Node.js 20 or later, no runtime dependency. Runs from GitHub with `npx github:AttackScout/attackscout-cli check example.com`.
 
 [Unreleased]: https://github.com/AttackScout/attackscout-cli/compare/v1.0.0...HEAD
+[1.0.1]: https://github.com/AttackScout/attackscout-cli/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/AttackScout/attackscout-cli/releases/tag/v1.0.0
