@@ -146,7 +146,7 @@ describe("run : erreurs API", () => {
     const r = await avecApi({ status: 403, body: { error: { code: "domain_excluded", message: "x" } } });
     expect(r.code).toBe(3);
     expect(r.err).toContain("excluded");
-    expect(r.err).not.toContain("espace/cles");
+    expect(r.err).not.toContain("espace/compte");
   });
 
   it("422, 500, corps non JSON, 200 inattendu", async () => {
