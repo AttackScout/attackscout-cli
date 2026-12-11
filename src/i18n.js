@@ -5,7 +5,7 @@ export const LANGS = ["fr", "en", "es", "de", "it", "pt"];
 
 const PRICING_SLUG = { fr: "tarifs", en: "pricing", es: "precios", de: "preise", it: "prezzi", pt: "precos" };
 
-export const KEYS_URL = "https://attackscout.com/espace/cles?utm_source=cli&utm_medium=terminal&utm_campaign=cli-cle";
+export const KEYS_URL = "https://attackscout.com/espace/compte?utm_source=cli&utm_medium=terminal&utm_campaign=cli-cle";
 
 export function pricingUrl(lang) {
   return `https://attackscout.com/${lang}/${PRICING_SLUG[lang]}?utm_source=cli&utm_medium=terminal&utm_campaign=cli-check`;

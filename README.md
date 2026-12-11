@@ -6,12 +6,12 @@ Part of [AttackScout](https://attackscout.com/en?utm_source=github&utm_medium=re
 
 ## Quick start
 
-1. Create a free API key (no card): [https://attackscout.com/espace/cles?utm_source=cli&utm_medium=terminal&utm_campaign=cli-cle](https://attackscout.com/espace/cles?utm_source=cli&utm_medium=terminal&utm_campaign=cli-cle). Channel `cli`, scope `scans:write`.
+1. Create a free API key (no card): [https://attackscout.com/espace/compte?utm_source=cli&utm_medium=terminal&utm_campaign=cli-cle](https://attackscout.com/espace/compte?utm_source=cli&utm_medium=terminal&utm_campaign=cli-cle). Channel `cli`, scope `scans:write`.
 2. Export it and run the audit:
 
 ```sh
 export ATTACKSCOUT_API_KEY=as_live_...
-npx github:AttackScout/attackscout-cli check example.com
+npx attackscout check example.com
 ```
 
 The key is read only from `ATTACKSCOUT_API_KEY`: never as an argument, never printed, no config file, nothing written to disk.
@@ -31,8 +31,8 @@ Exit codes: 0 ok, 1 problem found, 2 usage, 3 API or network error, 4 quota reac
 ## In CI
 
 ```sh
-npx github:AttackScout/attackscout-cli check example.com --min-grade B --fail-on ssl
-npx github:AttackScout/attackscout-cli check example.com --json | jq '.grade'
+npx attackscout check example.com --min-grade B --fail-on ssl
+npx attackscout check example.com --json | jq '.grade'
 ```
 
 ## Limits
