@@ -1,5 +1,9 @@
 # attackscout (CLI)
 
+[![Domain grade by AttackScout](https://attackscout.com/api/v1/grade/attackscout.com.svg)](https://attackscout.com/d/attackscout.com?src=badge&utm_source=github-readme&utm_medium=readme&utm_campaign=attackscout-cli)
+
+**See also:** [Pathly](https://pathlyhq.com/?utm_source=github-readme&utm_medium=readme&utm_campaign=attackscout-cli), checkout and user-journey monitoring for online shops.
+
 Audit the public exposure of a domain from your terminal: grade A to F, SSL certificate, DNS, email (SPF, DKIM, DMARC) and deadlines. Node 20+, zero runtime dependencies.
 
 Part of [AttackScout](https://attackscout.com/en?utm_source=github&utm_medium=repo&utm_campaign=attackscout-cli): what an attacker can see of your site from the Internet, explained simply, with the fix.
