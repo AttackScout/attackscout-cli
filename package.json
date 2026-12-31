@@ -1,6 +1,6 @@
 {
   "name": "attackscout",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Audit the public security of a domain from your terminal or CI: grade A to F, SSL certificate, DNS, email (SPF, DKIM, DMARC) and deadlines.",
   "license": "MIT",
   "type": "module",
