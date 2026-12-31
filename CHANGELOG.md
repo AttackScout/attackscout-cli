@@ -42,5 +42,5 @@ Every release has its own section: the CI refuses a version tag without one
 
 [Unreleased]: https://github.com/AttackScout/attackscout-cli/compare/v1.0.2...HEAD
 [1.0.2]: https://github.com/AttackScout/attackscout-cli/compare/v1.0.0...v1.0.2
-[1.0.1]: https://github.com/AttackScout/attackscout-cli/compare/v1.0.0...v1.0.1
+[1.0.1]: https://github.com/AttackScout/attackscout-cli/commit/2d72018fba55229a68465c14bcd2182e2c9f2c05
 [1.0.0]: https://github.com/AttackScout/attackscout-cli/releases/tag/v1.0.0
