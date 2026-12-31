@@ -37,7 +37,7 @@ npx attackscout check example.com --json | jq '.grade'
 
 ## Limits
 
-Free account quotas, per API key: 600 requests per hour and 100 audit requests per day (300 per day across all the keys of an account). A result less than 24 hours old is served from cache and still counts. Over quota the API answers HTTP 429 with a `Retry-After` header.
+Free account quotas, per API key: 60 requests per hour and 5 audit requests per day (10 per day across all the keys of an account, 2 active keys at most). A result less than 24 hours old is served from cache and still counts. Over quota the API answers HTTP 429 with a `Retry-After` header.
 
 ## Privacy
 
